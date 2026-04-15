@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Deep Learning
+tensorflow
+keras
+
+# Machine Learning Utilities
+scikit-learn
+
+# Notebook
+jupyter
+
+# Optional (if used in parts of your notebook)
+opencv-python
+Pillow
